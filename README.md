@@ -92,8 +92,8 @@ HotelManagementSystem.exe        (Windows)
 
 | Username | Password | Role |
 |---|---|---|
-| admin | 12345678 | Admin |
-| receptionist | 12345678 | Receptionist |
+| admin | admin123 | Admin |
+| receptionist1 | recep123 | Receptionist |
 
 ---
 
